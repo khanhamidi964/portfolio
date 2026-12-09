@@ -1,8 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0f172a">
+    <meta name="description" content="Pad Shah Khan Hamidi — Full Stack Developer building modern, responsive web applications.">
 
     <title>Khan Hamidi</title> 
 
@@ -17,7 +19,6 @@
 
     <!-- Devicon (Tech Icons) -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
-</head>
 </head>
 
 <body>
@@ -37,12 +38,15 @@
             <a href="#contact">Contact</a>
         </nav>
 
-        <button class="toggle" id="toggle">☰</button>
+        <div class="header-actions">
+            <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to light mode" title="Switch theme">
+                <i class="fa-solid fa-sun" aria-hidden="true"></i>
+            </button>
+            <button class="toggle" id="toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="nav">☰</button>
+        </div>
     </header>
 
-    <div class="overlay" id="overlay"></div>
-
-    <div class="overlay" id="overlay"></div>
+    <div class="menu-overlay" id="overlay"></div>
 
     <main class="content">
         <section class="home" id="home">
@@ -61,7 +65,7 @@
                      <a href="#contact" class="btn primary">
                           Hire Me
                         </a>
-                        <a href="#" class="btn secondary">Download CV</a>
+                        <a href="assets/cv.pdf" class="btn secondary" download>Download CV</a>
                     </div>
                 </div>
 
@@ -243,201 +247,105 @@
 
         </section>
 
-        <section class="projects" id="projects">
-
-            <div class="section-header">
-                <span>My Work</span>
-                <h2>Featured Projects</h2>
-                <p>
-                    Some of the projects I have built using PHP, Laravel, JavaScript and modern web technologies.
-                </p>
+        <section class="projects" id="projects" aria-labelledby="projects-title">
+            <div class="section-header projects-heading">
+                <span class="eyebrow">My work · 06 projects</span>
+                <h2 id="projects-title">Projects built to solve real problems</h2>
+                <p>Explore a selection of web applications and systems I have worked on, from business management tools to real-time communication and learning platforms.</p>
             </div>
 
             <div class="projects-grid">
-
-                <!-- Project 1 -->
-                <div class="project-card">
+                <article class="project-card">
                     <div class="project-image">
-                        <img src="https://i.ibb.co/5xvZgV4s/php-crud.png" alt="php crud" border="0">
-                        <div class="overlay">
-                            <a href="#">View</a>
-                            <a href="#">Code</a>
-                        </div>
+                        <img src="https://i.ibb.co/5xvZgV4s/php-crud.png" alt="PHP and AJAX CRUD management interface" loading="lazy">
+                        <span class="project-index">PROJECT 01</span>
+                        <span class="project-image-hint"><i class="fa-regular fa-image" aria-hidden="true"></i> Project preview</span>
                     </div>
-
                     <div class="project-content">
-                        <h3>CRUD with AJAX (PHP)</h3>
-                        <p>Real-time CRUD system using PHP, MySQL and AJAX without page reload.</p>
-
-                        <div class="tags">
-                            <span>PHP</span>
-                            <span>AJAX</span>
-                            <span>JSON</span>
-                            <span>MySQL</span>
-                            <span>jQuery</span>
-                        </div>
+                        <div class="project-kicker"><span class="project-dot"></span> Data management</div>
+                        <h3>AJAX CRUD Management</h3>
+                        <p>A real-time record management system that lets users create, view, update and delete data without reloading the page.</p>
+                        <div class="tags" aria-label="Technologies used"><span>PHP</span><span>MySQL</span><span>AJAX</span><span>jQuery</span><span>JSON</span></div>
+                        <a class="project-cta" href="#contact">Discuss a similar project <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
                     </div>
-                </div>
+                </article>
 
-                <!-- Project 2 -->
-                <div class="project-card">
+                <article class="project-card">
                     <div class="project-image">
-                        <img src="https://i.ibb.co/GQfVbYYz/home.png" alt="home" border="0">
-                        <div class="overlay">
-                            <a href="#">View</a>
-                            <a href="#">Code</a>
-                        </div>
+                        <img src="https://i.ibb.co/GQfVbYYz/home.png" alt="Student management system dashboard" loading="lazy">
+                        <span class="project-index">PROJECT 02</span>
+                        <span class="project-image-hint"><i class="fa-regular fa-image" aria-hidden="true"></i> Project preview</span>
                     </div>
-
                     <div class="project-content">
+                        <div class="project-kicker"><span class="project-dot"></span> Education platform</div>
                         <h3>Student Management System</h3>
-                        <p>Complete system for managing students, attendance, and records in PHP.</p>
-
-                        <div class="tags">
-                            <span>PHP</span>
-                            <span>MySQL</span>
-                            <span>Bootstrap</span>
-                        </div>
+                        <p>A centralized system for managing student information, attendance and academic records in one organized workspace.</p>
+                        <div class="tags" aria-label="Technologies used"><span>PHP</span><span>MySQL</span><span>Bootstrap</span></div>
+                        <a class="project-cta" href="#contact">Discuss a similar project <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
                     </div>
-                </div>
+                </article>
 
-                <!-- Project 3 -->
-                <div class="project-card">
+                <article class="project-card">
                     <div class="project-image">
-                        <img src="https://i.ibb.co/1j0v22r/shopping-bag-exchange-stockcake.webp"
-                            alt="shopping bag exchange stockcake" border="0">
-                        <div class="overlay">
-                            <a href="#">View</a>
-                            <a href="#">Code</a>
-                        </div>
+                        <img src="https://i.ibb.co/1j0v22r/shopping-bag-exchange-stockcake.webp" alt="Online shopping and e-commerce concept" loading="lazy">
+                        <span class="project-index">PROJECT 03</span>
+                        <span class="project-image-hint"><i class="fa-regular fa-image" aria-hidden="true"></i> Project preview</span>
                     </div>
-
                     <div class="project-content">
+                        <div class="project-kicker"><span class="project-dot"></span> E-commerce</div>
                         <h3>E-commerce Website</h3>
-                        <p>Full-featured online store with cart, checkout and admin panel in Laravel.</p>
-
-                        <div class="tags">
-                            <span>Laravel</span>
-                            <span>MySQL</span>
-                            <span>Blade</span>
-                        </div>
+                        <p>An online store concept featuring product browsing, a shopping cart, checkout flow and administration tools.</p>
+                        <div class="tags" aria-label="Technologies used"><span>Laravel</span><span>MySQL</span><span>Blade</span></div>
+                        <a class="project-cta" href="#contact">Discuss a similar project <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
                     </div>
-                </div>
+                </article>
 
-                <!-- Project 4 -->
-                <div class="project-card">
-
+                <article class="project-card">
                     <div class="project-image">
-                        <img src="https://i.ibb.co/qYsfyWb1/chat.png" alt="chat" border="0">
-
-
-                        <div class="overlay">
-                            <a href="#">Live</a>
-                            <a href="#">Code</a>
-                        </div>
+                        <img src="https://i.ibb.co/qYsfyWb1/chat.png" alt="Real-time chat application interface" loading="lazy">
+                        <span class="project-index">PROJECT 04</span>
+                        <span class="project-image-hint"><i class="fa-regular fa-image" aria-hidden="true"></i> Project preview</span>
                     </div>
-
                     <div class="project-content">
-
+                        <div class="project-kicker"><span class="project-dot"></span> Real-time application</div>
                         <h3>Real-Time Chat Application</h3>
-
-                        <p>
-                            A real-time messaging platform that enables instant communication
-                            between users using WebSockets with seamless live updates without page refresh.
-                        </p>
-
-                        <p>
-                            Supports private messaging, online/offline status, and instant message delivery
-                            with a responsive and modern UI.
-                        </p>
-
-                        <div class="tags">
-                            <span>Laravel</span>
-                            <span>WebSockets</span>
-                            <span>JavaScript</span>
-                            <span>Real-Time</span>
-                            <span>Authentication</span>
-                        </div>
-
+                        <p>A messaging platform for instant communication, with private conversations, online status and live message updates.</p>
+                        <div class="tags" aria-label="Technologies used"><span>Laravel</span><span>WebSockets</span><span>JavaScript</span><span>Authentication</span></div>
+                        <a class="project-cta" href="#contact">Discuss a similar project <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
                     </div>
+                </article>
 
-                </div>
-                <div class="project-card">
-
+                <article class="project-card">
                     <div class="project-image">
-                        <img src="https://i.ibb.co/RpkxLbSR/pharmacy-chemist-woman-drugstore-20019637.webp"
-                            alt="pharmacy chemist woman drugstore 20019637" border="0">
-
-                        <div class="overlay">
-                            <a href="#">View</a>
-                            <a href="#">Code</a>
-                        </div>
+                        <img src="https://i.ibb.co/RpkxLbSR/pharmacy-chemist-woman-drugstore-20019637.webp" alt="Pharmacy and medicine inventory concept" loading="lazy">
+                        <span class="project-index">PROJECT 05</span>
+                        <span class="project-image-hint"><i class="fa-regular fa-image" aria-hidden="true"></i> Project preview</span>
                     </div>
-
                     <div class="project-content">
-
+                        <div class="project-kicker"><span class="project-dot"></span> Business management</div>
                         <h3>Pharmacy Management System</h3>
-
-                        <p>
-                            A complete inventory and billing system designed for pharmacies to
-                            manage medicines, suppliers, sales, and stock in real time with
-                            secure admin control.
-                        </p>
-
-                        <p>
-                            Includes role-based authentication, invoice generation, and stock
-                            tracking system for efficient pharmacy operations.
-                        </p>
-
-                        <div class="tags">
-                            <span>Laravel</span>
-                            <span>MySQL</span>
-                            <span>Bootstrap</span>
-                            <span>Inventory System</span>
-                            <span>Billing</span>
-                        </div>
-
+                        <p>An inventory and billing system for managing medicines, suppliers, sales and stock, with role-based access and invoice generation.</p>
+                        <div class="tags" aria-label="Technologies used"><span>Laravel</span><span>MySQL</span><span>Bootstrap</span><span>Inventory</span><span>Billing</span></div>
+                        <a class="project-cta" href="#contact">Discuss a similar project <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
                     </div>
+                </article>
 
-                </div>
-                <!-- Project 5 -->
-                <div class="project-card">
+                <article class="project-card">
                     <div class="project-image">
-                        <img src="https://i.ibb.co/BKf2gCDw/dashboard.png" alt="dashboard" border="0">
-                        <div class="overlay">
-                            <a href="#">View</a>
-                            <a href="#">Code</a>
-                        </div>
+                        <img src="https://i.ibb.co/BKf2gCDw/dashboard.png" alt="Skills sharing platform dashboard" loading="lazy">
+                        <span class="project-index">PROJECT 06</span>
+                        <span class="project-image-hint"><i class="fa-regular fa-image" aria-hidden="true"></i> Project preview</span>
                     </div>
-
                     <div class="project-content">
-
+                        <div class="project-kicker"><span class="project-dot"></span> Learning & knowledge</div>
                         <h3>Skills Sharing Platform</h3>
-
-                        <p>
-                            A modern web-based platform designed for sharing knowledge through
-                            articles, tutorials, and research content. Users can publish, read,
-                            and explore technical skills across different categories.
-                        </p>
-
-                        <p>
-                            Built with a focus on clean UI, content management, and scalable
-                            backend architecture for future expansion into a full learning ecosystem.
-                        </p>
-
-                        <div class="tags">
-                            <span>Laravel</span>
-                            <span>MySQL</span>
-                            <span>Bootstrap</span>
-                            <span>REST API</span>
-                            <span>Authentication</span>
-                        </div>
-
+                        <p>A web platform for publishing, reading and discovering articles, tutorials and research content across different categories.</p>
+                        <div class="tags" aria-label="Technologies used"><span>Laravel</span><span>MySQL</span><span>Bootstrap</span><span>REST API</span><span>Authentication</span></div>
+                        <a class="project-cta" href="#contact">Discuss a similar project <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
                     </div>
-                </div>
-
+                </article>
             </div>
-
+            <p class="projects-note"><i class="fa-regular fa-lightbulb" aria-hidden="true"></i> Have an idea or a project in mind? <a href="#contact">Let’s build something together.</a></p>
         </section>
         <section class="contact" id="contact">
 
@@ -551,12 +459,12 @@
         </div>
 
         <div class="footer-bottom">
-            <p>© 2026 Your Name. All Rights Reserved.</p>
+            <p>© 2026 Pad Shah Khan Hamidi. All Rights Reserved.</p>
         </div>
 
     </footer>
 
-    <script src="js.js"></script>
+    <script src="js.js" defer></script>
 
 </body>
 
